@@ -1,0 +1,14 @@
+﻿{
+  "Name": "IMG loadimgtbl",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "4Zsi0qDjzUWnq3aCcsBBWQ",
+  "Reference": "5ezPGbSqGUGLRFlpQ6hTog/4Zsi0qDjzUWnq3aCcsBBWQ",
+  "ParentRef": "5ezPGbSqGUGLRFlpQ6hTog/SaT3u_ISF0-JcQjkFxsPeg",
+  "Created": "2026-03-09T10:42:51.1514179Z",
+  "Updated": "2026-03-09T10:42:51.1514179Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

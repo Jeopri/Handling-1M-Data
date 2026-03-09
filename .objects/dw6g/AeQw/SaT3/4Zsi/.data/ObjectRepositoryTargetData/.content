@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pjhwMQo420aNOltbXO3gWw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" DesignTimeRectangle="946, 519, 32, 32" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='loadimgtbl' tag='IMG' /&gt;" Guid="d183a5fc-8137-4227-b9e4-11ef60057374" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ad094983f3c9993b9904ede27274b4aa.jpg" xmlns="">0VjBug6B7tUmJYMOu3qpbwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

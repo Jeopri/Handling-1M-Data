@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="McTToLgxJk-WnN4g1DclRQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="b0402e70-6d62-4e44-82b6-ddc7500ad747" CvElementArea="327, 673, 476, 30" CvType="InputBox" DesignTimeRectangle="326, 673, 477, 28" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='ddlorderby' type='' tag='SELECT' class='max' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0d86822e-59f5-4a30-af1a-a4bf55349d95" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b0402e70-6d62-4e44-82b6-ddc7500ad747" CvTextArea="171, 680, 83, 14" CvTextArgument="Order By #7l:" CvType="Text" DesignTimeRectangle="170, 670, 151, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' matching:type='fuzzy' fuzzylevel:type='0.0' tag='TD' matching:tag='fuzzy' fuzzylevel:tag='0.0' class='' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Order By 排列:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Order By 排列:' /&gt;" Guid="476ef909-b169-4ca7-b984-2789c368843f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6cf7e1526631c088dde742bcf308b091.jpg" xmlns="">0dgbb63ei2E2j2eiKUaqU_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J0hoT1nL8UCH8dI0SmE4HA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/login.php" CVScreenId="6e6b56ae-8388-4c42-ae54-06d7fbf897c6" CvElementArea="940, 403, 167, 27" CvType="InputBox" DesignTimeRectangle="941, 404, 165, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='login_username' type='text' tag='INPUT' class='' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="15ff7fea-8419-4271-8e9a-197b5ba14113" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In 登陆' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6e6b56ae-8388-4c42-ae54-06d7fbf897c6" CvTextArea="828, 410, 106, 13" CvTextArgument="Username FAZ :" CvType="Text" DesignTimeRectangle="827, 401, 109, 31" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' aaname='Username 用户名 : ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username 用户名 :' /&gt;" Guid="031d2670-ea49-4ac5-8b87-632c16b12139" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="62a79eead8d806e6cc60b6b8ab83f2ad.jpg" xmlns="">0vioy4_r8DE26AaUzUYWaFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

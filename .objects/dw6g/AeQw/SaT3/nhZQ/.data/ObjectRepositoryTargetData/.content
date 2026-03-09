@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="S-WPmIgnE0Gm8et2w8vZwQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="95c95c43-3cf5-4425-9dab-94a9b9bc37ae" CvElementArea="309, 767, 212, 28" CvType="InputBox" DesignTimeRectangle="310, 769, 209, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='txtsearchstr' type='text' tag='INPUT' class='search-input-bar' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a3cb1786-a95b-47c0-8bc3-eb4f2a4b56c6" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="95c95c43-3cf5-4425-9dab-94a9b9bc37ae" CvTextArea="195, 774, 108, 15" CvTextArgument="Search String #3" CvType="Text" DesignTimeRectangle="195, 764, 110, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' matching:type='fuzzy' fuzzylevel:type='0.0' tag='TD' matching:tag='fuzzy' fuzzylevel:tag='0.0' class='' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Search String 搜索:' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Search String 搜索:' /&gt;" Guid="0a49e213-7875-4957-acf8-6bcdd4c54cf2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="76b2e1a5628d27a7d305bde6af0f9514.jpg" xmlns="">0bYpsVGEUkkerPmPJtyDbaQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

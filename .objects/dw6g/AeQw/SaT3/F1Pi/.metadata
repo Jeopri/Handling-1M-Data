@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Password 密码",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "F1PisQVS6USGDbZG8YK3qg",
+  "Reference": "5ezPGbSqGUGLRFlpQ6hTog/F1PisQVS6USGDbZG8YK3qg",
+  "ParentRef": "5ezPGbSqGUGLRFlpQ6hTog/SaT3u_ISF0-JcQjkFxsPeg",
+  "Created": "2026-03-09T03:09:53.1556994Z",
+  "Updated": "2026-03-09T03:09:53.1556994Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

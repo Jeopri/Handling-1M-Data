@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bYFinnwMH0q71_RTHMk8Rg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/controlpanel.php" DesignTimeRectangle="1445, 957, 40, 40" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                                                                                                                                                                                          Product Transaction Ranking 商品交易排名                                                                                      ' parentid='prod-report' tag='IMG' /&gt;" Guid="851b4581-a514-4b81-b74a-c4fea15695e5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Control Panel 控制板面' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3f7a023792343b0611d6ec218f81f849.jpg" xmlns="">0P0mMEDcafEOHZyHw6R9d-w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

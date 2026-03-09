@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JZeLX1mncUaPQb1QN7UM5Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="c7161a02-3909-4ac0-996b-7207efb410c6" CvType="AnyWordGroup" DesignTimeRectangle="8, 550, 912, 45" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TR' visibleinnertext='1&amp;#x9;100900507201&amp;#x9;FTC52*52PT&amp;#x9;FTC52*52PT table cloth&amp;#x9;&amp;#x9;H&amp;amp;G (Harmony Garments)&amp;#x9;1&amp;#x9;129.00&amp;#x9;64.50&amp;#x9;19.50&amp;#x9;-1&amp;#x9;1' /&gt;" Guid="4bd69f05-9911-47f8-b0c2-c843c00cedf2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="e7d4dce1d4444146935523d0303e6b69.jpg" xmlns="">0n0pvodxgMUilHSpj9IjwCg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

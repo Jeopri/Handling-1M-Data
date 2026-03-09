@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="D9XqwVPvqUWsez9kCO4Scg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="302d8ff0-6e9d-47d3-bd55-e25e6308d45e" CvElementArea="693, 366, 111, 26" CvType="InputBox" DesignTimeRectangle="694, 367, 109, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='txtDateTo' tableRow='2' tag='INPUT' /&gt;" Guid="690dc550-56d4-4345-889e-641914144d51" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="77f71f6b-afc7-4919-a99f-0458a3ead471" CvElementArea="693, 366, 111, 26" CvTextArea="601, 374, 72, 12" CvTextArgument="Date BAB To" CvType="InputBox" DesignTimeRectangle="599, 364, 207, 31" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' class='' tag='TD' aaname=' &amp;#x9;&amp;#x9;&amp;#x9;&amp;#x9;            &amp;#x9;Date 日期 To 至: &amp;#x9;&amp;#x9;&amp;#x9;&amp;#x9;            &amp;#x9; &amp;#x9;&amp;#x9;&amp;#x9;&amp;#x9;            ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Date 日期 To 至:' /&gt;" Guid="2c0e295b-dcdd-4f9e-a3bb-56edaad56f5c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="df11aba89b240c99db9ecd4491e84cf2.jpg" xmlns="">0ZuEOzsWkA0a74S3nnud4VA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

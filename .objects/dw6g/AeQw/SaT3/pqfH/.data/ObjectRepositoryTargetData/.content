@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QlXll5viGkuM3maoDWSrzg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="43.153.215.143/productranking.php" CVScreenId="895e01a6-7431-4b88-bf81-6f90316a3958" CvElementArea="368, 710, 61, 28" CvType="InputBox" DesignTimeRectangle="369, 711, 59, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='txttop' matching:id='fuzzy' fuzzylevel:id='0.0' tableRow='12' tag='INPUT' matching:tag='fuzzy' fuzzylevel:tag='0.0' value='10' matching:value='fuzzy' fuzzylevel:value='0.0' idx='3' /&gt;" Guid="fa8f9737-22c4-4890-bc97-2be8cdeb36f1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Product Transaction Ranking 产品排行榜' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="3403552dc5e48856eafe95b11487d119.jpg" xmlns="">0c4JYqyYZZky4Ot9v2M1mgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
